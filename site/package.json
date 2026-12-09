@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
+    "@tailwindcss/vite": "^4.3.5",
     "@vercel/analytics": "^2.0.1",
     "motion": "^14.9.0",
     "react": "^19.3.1",
@@ -18,13 +18,13 @@
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
-    "oxlint": "^1.89.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.96.0",
     "typescript": "~7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.1"
   },
   "description": "This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.",
   "main": "index.js",
